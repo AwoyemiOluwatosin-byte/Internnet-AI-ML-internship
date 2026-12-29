@@ -10,7 +10,7 @@ This repository contains my three machine learning tasks for the internship.
 |---|---|---|---|
 | 1. House Price Prediction | [task1-house-price](task1-house-price) | Regression | Completed |
 | 2. Iris Flower Classification | [task2-iris](task2-iris) | Classification | Completed |
-| 3. Diabetes Prediction | [task3-diabetes](task3-diabetes) | Classification | Not started |
+| 3. Diabetes Prediction | [task3-diabetes](task3-diabetes) | Classification | Completed |
 
 ## Tools
 
